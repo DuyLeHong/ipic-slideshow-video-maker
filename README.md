@@ -5,12 +5,13 @@
 <h1 align="center">iPic: Slideshow &amp; Video Maker</h1>
 
 <p align="center">
-  <b>Turn your photos and video clips into a slideshow video with music on iPhone and iPad.</b><br>
+  <b>Turn your photos and video clips into a slideshow video with music on iPhone, iPad and Android.</b><br>
   Templates, AI Auto Slideshow, 80+ songs, 23 transitions, HD and 4K export, no watermark.
 </p>
 
 <p align="center">
   <a href="https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo&mt=8"><img src="https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Download iPic on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get iPic on Google Play"></a>
 </p>
 
 <p align="center">
@@ -23,6 +24,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple" alt="iOS 16.0+">
+  <img src="https://img.shields.io/badge/Android-8.0%2B-34A853?logo=android&logoColor=white" alt="Android 8.0+">
   <img src="https://img.shields.io/badge/version-6.0-blue" alt="Version 6.0">
   <img src="https://img.shields.io/badge/downloads-190%2C000%2B-brightgreen" alt="190,000+ downloads">
   <img src="https://img.shields.io/badge/languages-44-orange" alt="44 languages">
@@ -43,7 +45,7 @@
 
 ## What is iPic?
 
-**iPic: Slideshow & Video Maker** is an iOS app that turns the photos, Live Photos and video clips on your iPhone or iPad into a slideshow video with music in a few minutes. It has been downloaded more than 190,000 times and has lots of positive reviews on the App Store. iPic adds no watermark to your videos.
+**iPic: Slideshow & Video Maker** is an app for iPhone, iPad and Android that turns your photos, Live Photos and video clips into a slideshow video with music in a few minutes. It has been downloaded more than 190,000 times and has lots of positive reviews on the App Store. iPic adds no watermark to your videos.
 
 ### How it works
 1. Pick your photos, Live Photos and video clips. Add as many as you like.
@@ -66,7 +68,8 @@
 | | |
 |---|---|
 | **App Store** | [iPic: Slideshow & Video Maker](https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo&mt=8) |
-| **Requires** | iPhone or iPad with iOS 16.0 or later |
+| **Google Play** | [iPic: Slideshow Video Maker](https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo) |
+| **Requires** | iPhone or iPad with iOS 16.0 or later, or an Android phone, foldable or tablet with Android 8.0 or later |
 | **Developer** | [Duy Le](https://apps.apple.com/developer/duy-le/id1229494014) |
 | **Website** | [ipic-slideshow.pages.dev](https://ipic-slideshow.pages.dev/) |
 | **Try it in your browser** | [Online slideshow maker](https://ipic-slideshow.pages.dev/app/) |
@@ -77,6 +80,8 @@
 
 - Promo video (captions in 47 languages): https://www.youtube.com/watch?v=BhGlord1Nv4
 - YouTube Shorts: https://youtube.com/shorts/hlGndnB3ss4
+- iPic for Android (captions in 30 languages): https://www.youtube.com/watch?v=g5EJ0LJhrdg
+- iPic for Android, YouTube Shorts: https://youtube.com/shorts/d4DIA6TbsYQ
 
 ## Guides and ideas
 
@@ -153,7 +158,7 @@ The app and its website are available in many languages:
 No. Videos are saved without a watermark.
 
 **Is iPic available on Android?**
-No. iPic is made for iPhone and iPad (iOS 16.0 or later).
+Yes. iPic is on [Google Play](https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo) for phones, foldables and tablets with Android 8.0 or later, and on the App Store for iPhone and iPad (iOS 16.0 or later).
 
 **Are my photos uploaded?**
 No. Editing and the AI photo picker run on your device.
@@ -170,7 +175,8 @@ No. Editing and the AI photo picker run on your device.
 ---
 
 <p align="center">
-  <a href="https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo&mt=8"><b>Download iPic: Slideshow &amp; Video Maker on the App Store</b></a>
+  <a href="https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo&mt=8"><b>Download iPic: Slideshow &amp; Video Maker on the App Store</b></a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo"><b>Get it on Google Play</b></a>
 </p>
 
-<sub>App Store, iPhone and iPad are trademarks of Apple Inc. This repository contains marketing material only; the app source code is not included.</sub>
+<sub>App Store, iPhone and iPad are trademarks of Apple Inc. Android and Google Play are trademarks of Google LLC. This repository contains marketing material only; the app source code is not included.</sub>

@@ -5,12 +5,13 @@
 <h1 align="center">iPic: Ghép Ảnh Thành Video</h1>
 
 <p align="center">
-  <b>Ghép ảnh và video clip thành video trình chiếu có nhạc ngay trên iPhone và iPad.</b><br>
+  <b>Ghép ảnh và video clip thành video trình chiếu có nhạc ngay trên iPhone, iPad và Android.</b><br>
   26 mẫu, AI tự tạo slideshow, hơn 80 bài nhạc, 23 kiểu chuyển cảnh, xuất HD và 4K, không watermark.
 </p>
 
 <p align="center">
   <a href="https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo-vi&mt=8"><img src="https://img.shields.io/badge/Tải_về_trên-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="Tải iPic trên App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo-vi"><img src="https://img.shields.io/badge/Tải_trên-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Tải iPic trên Google Play"></a>
 </p>
 
 <p align="center">
@@ -36,7 +37,7 @@
 
 ## iPic là gì?
 
-**iPic: Ghép Ảnh Thành Video** là app iOS giúp bạn ghép ảnh, Live Photo và video clip thành video trình chiếu có nhạc chỉ trong vài phút. App đã có hơn 190.000 lượt tải và rất nhiều đánh giá tích cực trên App Store. iPic không chèn watermark vào video của bạn.
+**iPic: Ghép Ảnh Thành Video** là app cho iPhone, iPad và Android giúp bạn ghép ảnh, Live Photo và video clip thành video trình chiếu có nhạc chỉ trong vài phút. App đã có hơn 190.000 lượt tải và rất nhiều đánh giá tích cực trên App Store. iPic không chèn watermark vào video của bạn.
 
 ### Cách dùng
 1. Chọn ảnh, Live Photo và video clip. Bao nhiêu tùy thích.
@@ -59,7 +60,8 @@
 | | |
 |---|---|
 | **App Store** | [iPic: Ghép Ảnh Thành Video](https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo-vi&mt=8) |
-| **Yêu cầu** | iPhone hoặc iPad chạy iOS 16.0 trở lên |
+| **Google Play** | [iPic: Ghép Ảnh Thành Video](https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo-vi) |
+| **Yêu cầu** | iPhone hoặc iPad chạy iOS 16.0 trở lên, hoặc điện thoại, máy gập, máy tính bảng chạy Android 8.0 trở lên |
 | **Nhà phát triển** | [Duy Le](https://apps.apple.com/developer/duy-le/id1229494014) |
 | **Trang web** | [ipic-slideshow.pages.dev/vi](https://ipic-slideshow.pages.dev/vi/) |
 
@@ -69,6 +71,8 @@
 
 - Video (phụ đề 47 ngôn ngữ, có tiếng Việt): https://www.youtube.com/watch?v=BhGlord1Nv4
 - YouTube Shorts: https://youtube.com/shorts/hlGndnB3ss4
+- iPic cho Android (phụ đề 30 ngôn ngữ): https://www.youtube.com/watch?v=g5EJ0LJhrdg
+- iPic cho Android, YouTube Shorts: https://youtube.com/shorts/d4DIA6TbsYQ
 
 ## Hướng dẫn và ý tưởng
 
@@ -92,5 +96,6 @@
 ---
 
 <p align="center">
-  <a href="https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo-vi&mt=8"><b>Tải iPic: Ghép Ảnh Thành Video trên App Store</b></a>
+  <a href="https://apps.apple.com/app/apple-store/id1253533671?pt=118638671&ct=github-repo-vi&mt=8"><b>Tải iPic: Ghép Ảnh Thành Video trên App Store</b></a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.hdpsolutions.videocutter&referrer=utm_source%3Dgithub%26utm_medium%3Drepo-vi"><b>Tải trên Google Play</b></a>
 </p>

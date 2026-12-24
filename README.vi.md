@@ -52,8 +52,8 @@
 - **Thu âm lời thoại** ngay trên slideshow.
 - **Chỉnh sửa theo ý bạn:** 23 kiểu chuyển cảnh, 10 bộ lọc, tiêu đề mở đầu, phụ đề, chữ kết thúc với nhiều phông và màu, sticker động (pháo giấy, trái tim, tuyết, pháo hoa), kéo thả sắp xếp, chỉnh thời lượng từng ảnh, cắt video clip. Dự án được lưu tự động.
 - **Đủ mọi khổ:** 9:16 cho Reels, TikTok, Shorts và story, 16:9 cho TV và YouTube, 1:1, 4:5 hoặc khổ gốc.
-- **HD và 4K:** lưu 720p hoặc 1080p HD. 4K và một vài mẫu đặc biệt mở khóa khi xem một quảng cáo ngắn.
-- **Không watermark:** video lưu ra sạch. iPic duy trì nhờ quảng cáo.
+- **HD và 4K:** lưu 720p, 1080p HD hoặc 4K.
+- **Không watermark:** video lưu ra sạch.
 
 ## Tải app
 

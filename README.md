@@ -60,8 +60,8 @@
 - **Voice-over:** record your own voice over the slideshow.
 - **Edit your way:** 23 transitions, 10 filters, opening title, subtitle and ending text with fonts and colors, animated stickers (confetti, hearts, snow, fireworks), drag to reorder, time per photo, trim video clips. Projects are saved automatically.
 - **Every format:** 9:16 for Reels, TikTok, Shorts and stories, 16:9 for TV and YouTube, 1:1, 4:5 or the original shape.
-- **HD and 4K:** save in 720p or 1080p HD. 4K and a few special templates unlock after a short ad.
-- **No watermark:** your videos are saved clean. iPic is supported by ads.
+- **HD and 4K:** save in 720p, 1080p HD or 4K.
+- **No watermark:** your videos are saved clean.
 
 ## Download
 
